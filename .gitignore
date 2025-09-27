@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/src/Reports.Application/bin/Debug/net9.0
+/src/Reports.Application/obj
+/src/Reports.Domain/bin/Debug/net9.0
+/src/Reports.Domain/obj
+/src/Reports.Infrastructure/bin/Debug/net9.0
+/src/Reports.Infrastructure/obj
+/src/Reports.WebApi/bin/Debug/net9.0
+/src/Reports.WebApi/obj
